@@ -49,6 +49,18 @@ export const Navbar = () => {
             Contact
           </Link>
         </li>
+        <li>
+          <Link
+            to="/resume"
+            className={
+            location.pathname === "/resume"
+              ? "font-bold text-yellow-300"
+              : ""
+            }
+          >
+            Resume
+          </Link>
+        </li>
       </ul>
     </nav>
   );
